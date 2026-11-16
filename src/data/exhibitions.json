@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-09",
+  "updatedAt": "2026-11-16",
   "exhibitions": [
     {
       "facilityId": "nmwa",
@@ -238,7 +238,7 @@
     },
     {
       "facilityId": "top-museum",
-      "title": "ふたたびくみたてる 日本の新進作家 vol.23",
+      "title": "ふたたびくみたてる 日本の新進作家 vol. 23",
       "url": "https://topmuseum.jp/exhibition/5423/",
       "imageUrl": "https://topmuseum.jp/wp-content/uploads/2026/08/CJP23_karibe_web.jpg",
       "startDate": "2026-09-30",
@@ -326,19 +326,19 @@
     },
     {
       "facilityId": "setagaya-art-museum",
-      "title": "スウェーデン・テキスタイル",
-      "url": "https://www.setagayaartmuseum.or.jp/exhibition/special/detail.php?id=sp00230",
-      "imageUrl": "https://www.setagayaartmuseum.or.jp/assets/exhibition/images/sp_upld01049_c.jpg",
-      "startDate": "2026-09-19",
-      "endDate": "2026-11-15"
-    },
-    {
-      "facilityId": "setagaya-art-museum",
       "title": "銅版画家・駒井哲郎",
       "url": "https://www.setagayaartmuseum.or.jp/exhibition/special/detail.php?id=sp00231",
       "imageUrl": "https://www.setagayaartmuseum.or.jp/assets/exhibition/images/sp_upld01174_c.jpg",
       "startDate": "2026-11-28",
       "endDate": "2027-01-31"
+    },
+    {
+      "facilityId": "setagaya-art-museum",
+      "title": "生命の惑星 セタビの森のわたしたち",
+      "url": "https://www.setagayaartmuseum.or.jp/exhibition/special/detail.php?id=sp00232",
+      "imageUrl": "https://www.setagayaartmuseum.or.jp/assets/exhibition/images/sp_upld01172_c.jpg",
+      "startDate": "2027-02-13",
+      "endDate": "2027-03-31"
     },
     {
       "facilityId": "opera-city-gallery",
@@ -360,13 +360,9 @@
       "facilityId": "moma-kanagawa-hayama",
       "title": "松本陽子 宵の明星を見た日",
       "url": "https://www.moma.pref.kanagawa.jp/exhibition/2026-matsumoto-yoko/",
-      "imageUrl": "https://www.moma.pref.kanagawa.jp/wordpress/wp-content/uploads/2026-matsumoto-yoko-w_A-360x360.jpg"
-    },
-    {
-      "facilityId": "moma-kanagawa-hayama",
-      "title": "銅版画家・駒井哲郎 掌上にひろがる星座のように",
-      "url": "https://www.moma.pref.kanagawa.jp/exhibition/2026-komai-tetsuro/",
-      "imageUrl": "https://www.moma.pref.kanagawa.jp/wordpress/wp-content/uploads/2026-komai-tetsuro-w_A-360x234.jpg"
+      "imageUrl": "https://www.moma.pref.kanagawa.jp/wordpress/wp-content/uploads/2026-matsumoto-yoko-w_A-360x360.jpg",
+      "startDate": "2026-11-28",
+      "endDate": "2027-02-28"
     },
     {
       "facilityId": "okada-museum",
@@ -450,6 +446,14 @@
     },
     {
       "facilityId": "kadokawa-musashino-museum",
+      "title": "銀河鉄道999 THE GALAXY EXPERIENCE あの旅は、まだ続いている。",
+      "url": "https://kadcul.com/event/260",
+      "imageUrl": "https://kadcul.com/storage/files/shares/1F%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93999/GX999_%E3%82%AD%E3%83%BC%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB_m.jpg?u=1773705271983",
+      "startDate": "2026-04-25",
+      "endDate": "2026-11-23"
+    },
+    {
+      "facilityId": "kadokawa-musashino-museum",
       "title": "わたしをすくう エッセイマンガの処方箋展",
       "url": "https://kadcul.com/event/276",
       "imageUrl": "https://kadcul.com/storage/files/shares/4F%E3%82%A8%E3%83%83%E3%82%BB%E3%82%A4%E3%83%9E%E3%83%B3%E3%82%AC/%E3%82%A8%E3%83%83%E3%82%BB%E3%82%A4%E3%83%9E%E3%83%B3%E3%82%AC%E5%B1%95_HP%E3%83%90%E3%83%8A%E3%83%BCver3_m.jpg?u=1787010548351",
@@ -485,6 +489,12 @@
       "imageUrl": "https://www.chiba-muse.or.jp/ART/cms/wp-content/uploads/2026/03/2ed15499ed7db503381c89ad0baa0031-1.jpg"
     },
     {
+      "facilityId": "chiba-pref-museum-art",
+      "title": "第50回千葉県移動美術館 旅するケンビコレクション&minus;千葉県立美術館&times;柏市ゆかりの芸術家たち",
+      "url": "https://www.chiba-muse.or.jp/ART/exhibition/events/event-12397/",
+      "imageUrl": "https://www.chiba-muse.or.jp/ART/cms/wp-content/uploads/2026/10/4cfa2b1183bd715aa75ab3cc16119055.jpg"
+    },
+    {
       "facilityId": "chiba-city-museum-art",
       "title": "月と星と―美術がつなぐとき",
       "url": "https://www.ccma-net.jp/exhibitions/special/26-9-16-11-23/",
@@ -504,7 +514,7 @@
       "facilityId": "chiba-city-museum-art",
       "title": "八木一夫、その家族",
       "url": "https://www.ccma-net.jp/exhibitions/special/26-12-9-27-2-11/",
-      "imageUrl": "https://www.ccma-net.jp/wp-content/uploads/2026/03/collection_3040017-1200x630.jpg",
+      "imageUrl": "https://www.ccma-net.jp/wp-content/uploads/2026/11/yagiA4_web-630x891.jpg",
       "startDate": "2026-12-09",
       "endDate": "2027-02-11"
     },
