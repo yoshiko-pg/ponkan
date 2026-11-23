@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-16",
+  "updatedAt": "2026-11-23",
   "exhibitions": [
     {
       "facilityId": "nmwa",
@@ -20,7 +20,7 @@
       "facilityId": "nmwa",
       "title": "劇場をめぐるイメージ―ドラクロワ、ドーミエからトゥールーズ=ロートレック、クリンガーまで",
       "url": "https://www.nmwa.go.jp/jp/exhibitions/2026theater.html",
-      "imageUrl": "https://www.nmwa.go.jp/wp-content/uploads/2026/09/%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC-scaled.jpg",
+      "imageUrl": "https://www.nmwa.go.jp/wp-content/uploads/2026/09/%E3%83%9D%E3%82%B9%E3%82%BF%E3%83%BC-724x1024.jpg.nmwa.webp",
       "startDate": "2026-10-20",
       "endDate": "2027-01-11"
     },
@@ -28,7 +28,7 @@
       "facilityId": "nmwa",
       "title": "テート美術館 ターナー展――崇高の絵画、現代美術との対話",
       "url": "https://www.nmwa.go.jp/jp/exhibitions/2026turner.html",
-      "imageUrl": "https://www.nmwa.go.jp/wp-content/uploads/2026/09/2026turner.jpg",
+      "imageUrl": "https://www.nmwa.go.jp/wp-content/uploads/2026/09/2026turner.jpg.nmwa.webp",
       "startDate": "2026-10-24",
       "endDate": "2027-02-21"
     },
@@ -68,7 +68,7 @@
       "facilityId": "mori-art",
       "title": "森アートアワード2026 グランプリ受賞記念展：片山真理",
       "url": "https://www.mori.art.museum/jp/exhibitions/moricaf2026/index.html",
-      "imageUrl": "https://www.mori.art.museum/files/exhibitions/2026/05/19/img_moricaf2026_01.jpg",
+      "imageUrl": "https://www.mori.art.museum/files/exhibitions/2026/11/10/img_moricaf2026_02.jpg",
       "startDate": "2026-10-31",
       "endDate": "2027-03-28"
     },
@@ -469,6 +469,13 @@
       "endDate": "2027-04-05"
     },
     {
+      "facilityId": "kadokawa-musashino-museum",
+      "title": "角川源義の時代～荒波を越えて～",
+      "url": "https://kadcul.com/event/243",
+      "imageUrl": "https://kadcul.com/storage/files/shares/5F%20%E6%AD%A6%E8%94%B5%E9%87%8EG/%E8%A7%92%E5%B7%9D%E6%BA%90%E7%BE%A9%E5%B1%95/%E8%A7%92%E5%B7%9D%E6%BA%90%E7%BE%A9%E5%B1%95KV%EF%BC%88HP%E3%83%88%E3%83%83%E3%83%97%E7%94%A8%EF%BC%89_0323%E6%9B%B4%E6%96%B0_m.jpg?u=1774847534243",
+      "startDate": "2026-12-02"
+    },
+    {
       "facilityId": "omiya-bonsai-museum",
       "title": "企画展「水石／類推の山－大和田良写真展」",
       "url": "https://www.bonsai-art-museum.jp/ja/exhibition/exhibition-11943/",
@@ -517,6 +524,14 @@
       "imageUrl": "https://www.ccma-net.jp/wp-content/uploads/2026/11/yagiA4_web-630x891.jpg",
       "startDate": "2026-12-09",
       "endDate": "2027-02-11"
+    },
+    {
+      "facilityId": "chiba-city-museum-art",
+      "title": "第58回 千葉市民美術展覧会",
+      "url": "https://www.ccma-net.jp/exhibitions/special/27-2-20-3-12/",
+      "imageUrl": "https://www.ccma-net.jp/wp-content/uploads/2022/04/%E5%B8%82%E5%B1%95.jpg",
+      "startDate": "2027-02-20",
+      "endDate": "2027-03-12"
     },
     {
       "facilityId": "taro-okamoto-museum",
