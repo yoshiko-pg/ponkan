@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-30",
   "exhibitions": [
     {
       "facilityId": "nmwa",
@@ -121,6 +121,12 @@
     },
     {
       "facilityId": "mot",
+      "title": "ちょっとMOTフェス 2026秋",
+      "url": "https://www.mot-art-museum.jp/exhibitions/MOTPlus-ChottoMOTFes2026/",
+      "imageUrl": "https://www.mot-art-museum.jp/_assets/images/head/og-image@2x.png"
+    },
+    {
+      "facilityId": "mot",
       "title": "多田美波―光、凛と ゆれる",
       "url": "https://www.mot-art-museum.jp/exhibitions/Tada-Minami/",
       "imageUrl": "https://www.mot-art-museum.jp/exhibitions/mototada_web_img_GIF.gif",
@@ -152,19 +158,19 @@
       "endDate": "2027-01-31"
     },
     {
+      "facilityId": "artizon",
+      "title": "ARTIZON NOW ひろがる、つながる、コレクション",
+      "url": "https://www.artizon.museum/exhibition/detail/615",
+      "imageUrl": "https://atz-image.s3.ap-northeast-1.amazonaws.com/9917489726ab5befc205491.90638689.jpg",
+      "startDate": "2027-02-23",
+      "endDate": "2027-05-30"
+    },
+    {
       "facilityId": "mimt",
       "title": "フォンタネージ――イタリアの光・心の風景",
       "url": "https://mimt.jp/ex_sp/fontanesi/",
       "imageUrl": "https://mimt.jp/wp-content/themes/mimt/assets/ex_sp/img/fontanesi/top/fv_key-visual.webp",
       "startDate": "2025-04-05"
-    },
-    {
-      "facilityId": "nezu-museum",
-      "title": "特別展 舞楽装束 受け継がれる染織の美",
-      "url": "https://www.nezu-muse.or.jp/jp/exhibitions/current/",
-      "imageUrl": "https://www.nezu-muse.or.jp/jp/exhibitions/images/main20261024.jpg?v5",
-      "startDate": "2026-10-24",
-      "endDate": "2026-11-23"
     },
     {
       "facilityId": "nezu-museum",
@@ -189,22 +195,6 @@
       "imageUrl": "https://www.2121designsight.jp/program/time/header.jpg",
       "startDate": "2027-02-05",
       "endDate": "2027-05-23"
-    },
-    {
-      "facilityId": "yokohama-museum",
-      "title": "毛利悠子 Recompose — 第60回ヴェネチア・ビエンナーレ日本館帰国展",
-      "url": "https://yokohama.art.museum/exhibition/202607_mohriyuko/",
-      "imageUrl": "https://yokohama.art.museum/wp-content/uploads/2026/06/YM_Yokohama_PCspecialexhibition-1.jpg",
-      "startDate": "2026-07-24",
-      "endDate": "2026-11-23"
-    },
-    {
-      "facilityId": "yokohama-museum",
-      "title": "マリー・アントワネット・スタイル",
-      "url": "https://yokohama.art.museum/exhibition/202608_marie2026/",
-      "imageUrl": "https://yokohama.art.museum/wp-content/uploads/2026/03/MAS_web_0310_1200x800-J.jpg",
-      "startDate": "2026-08-01",
-      "endDate": "2026-11-23"
     },
     {
       "facilityId": "ueno-royal-museum",
@@ -246,27 +236,11 @@
     },
     {
       "facilityId": "top-museum",
-      "title": "木村伊兵衛写真賞第50回記念写真展",
-      "url": "https://topmuseum.jp/exhibition/5478/",
-      "imageUrl": "https://topmuseum.jp/wp-content/uploads/2026/03/kimura_flyer_omote-scaled.jpg",
-      "startDate": "2026-10-31",
-      "endDate": "2026-11-23"
-    },
-    {
-      "facilityId": "top-museum",
       "title": "岡田 敦",
       "url": "https://topmuseum.jp/exhibition/12698/",
       "imageUrl": "https://topmuseum.jp/wp-content/uploads/2026/09/web01_OkadaAtsushi_PhantomHorses-scaled.jpg",
       "startDate": "2026-12-01",
       "endDate": "2027-01-17"
-    },
-    {
-      "facilityId": "sumida-hokusai",
-      "title": "開館10周年記念 特別展 ベスト オブ すみだ北斎美術館ー隅田川両岸景色図巻と名品ー",
-      "url": "https://hokusai-museum.jp/modules/Exhibition/exhibitions/view/5021",
-      "imageUrl": "https://hokusai-museum.jp/uploads/files/upload_file/exhibition/chirashi_image/1383/medium_%E3%83%81%E3%83%A9%E3%82%B7%E8%A1%A8ol.jpg",
-      "startDate": "2026-09-15",
-      "endDate": "2026-11-23"
     },
     {
       "facilityId": "sumida-hokusai",
@@ -278,7 +252,7 @@
     },
     {
       "facilityId": "yamatane-museum",
-      "title": "ザ・ベスト・オブ・山種コレクションⅠ",
+      "title": "ザ・ベスト・オブ・山種コレクションⅠ ―横山大観、竹内栖鳳から上村松園、速水御舟へ―（2026年）",
       "url": "https://www.yamatane-museum.jp/exhibitions/2026/yamatane-collection1.html",
       "imageUrl": "https://www.yamatane-museum.jp/uploads/9aa8dc1d512503fc8901d698bae3145a30ee0810.jpg",
       "startDate": "2026-10-10",
@@ -286,7 +260,7 @@
     },
     {
       "facilityId": "yamatane-museum",
-      "title": "ザ・ベスト・オブ・山種コレクションⅡ",
+      "title": "ザ・ベスト・オブ・山種コレクションⅡ ―東山魁夷、平山郁夫から千住博、山口晃へ―（2026年）",
       "url": "https://www.yamatane-museum.jp/exhibitions/2026/yamatane-collection2.html",
       "imageUrl": "https://www.yamatane-museum.jp/uploads/20261212-flyer-yamatane-collection2.jpg",
       "startDate": "2026-12-12",
@@ -363,6 +337,14 @@
       "imageUrl": "https://www.moma.pref.kanagawa.jp/wordpress/wp-content/uploads/2026-matsumoto-yoko-w_A-360x360.jpg",
       "startDate": "2026-11-28",
       "endDate": "2027-02-28"
+    },
+    {
+      "facilityId": "moma-kanagawa-hayama",
+      "title": "深川遙想 伊東深水と関根正二",
+      "url": "https://www.moma.pref.kanagawa.jp/exhibition/2026-ito-shinsui-and-sekine-shoji/",
+      "imageUrl": "https://www.moma.pref.kanagawa.jp/wordpress/wp-content/uploads/2026-ito-shinsui-and-sekine-shoji-w_A-261x360.jpg",
+      "startDate": "2027-02-13",
+      "endDate": "2027-05-23"
     },
     {
       "facilityId": "okada-museum",
@@ -446,14 +428,6 @@
     },
     {
       "facilityId": "kadokawa-musashino-museum",
-      "title": "銀河鉄道999 THE GALAXY EXPERIENCE あの旅は、まだ続いている。",
-      "url": "https://kadcul.com/event/260",
-      "imageUrl": "https://kadcul.com/storage/files/shares/1F%E9%8A%80%E6%B2%B3%E9%89%84%E9%81%93999/GX999_%E3%82%AD%E3%83%BC%E3%83%93%E3%82%B8%E3%83%A5%E3%82%A2%E3%83%AB_m.jpg?u=1773705271983",
-      "startDate": "2026-04-25",
-      "endDate": "2026-11-23"
-    },
-    {
-      "facilityId": "kadokawa-musashino-museum",
       "title": "わたしをすくう エッセイマンガの処方箋展",
       "url": "https://kadcul.com/event/276",
       "imageUrl": "https://kadcul.com/storage/files/shares/4F%E3%82%A8%E3%83%83%E3%82%BB%E3%82%A4%E3%83%9E%E3%83%B3%E3%82%AC/%E3%82%A8%E3%83%83%E3%82%BB%E3%82%A4%E3%83%9E%E3%83%B3%E3%82%AC%E5%B1%95_HP%E3%83%90%E3%83%8A%E3%83%BCver3_m.jpg?u=1787010548351",
@@ -476,38 +450,28 @@
       "startDate": "2026-12-02"
     },
     {
-      "facilityId": "omiya-bonsai-museum",
-      "title": "企画展「水石／類推の山－大和田良写真展」",
-      "url": "https://www.bonsai-art-museum.jp/ja/exhibition/exhibition-11943/",
-      "imageUrl": "https://www.bonsai-art-museum.jp/wp-content/uploads/2026/09/195b51f5a4c59c79f06ecfe94f07ee8a-211x300.jpg",
-      "startDate": "2026-10-24",
-      "endDate": "2026-11-29"
-    },
-    {
       "facilityId": "chiba-pref-museum-art",
       "title": "大チーバくん展一さかざきちはるとチーバくんの20年",
       "url": "https://www.chiba-muse.or.jp/ART/exhibition/events/event-10036/",
-      "imageUrl": "https://www.chiba-muse.or.jp/ART/cms/wp-content/uploads/2025/11/maneki_H1_1118-02.jpg"
+      "imageUrl": "https://www.chiba-muse.or.jp/ART/cms/wp-content/uploads/2025/11/maneki_H1_1118-02.jpg",
+      "startDate": "2026-10-31",
+      "endDate": "2027-01-17"
+    },
+    {
+      "facilityId": "chiba-pref-museum-art",
+      "title": "第50回千葉県移動美術館 旅するケンビコレクション−千葉県立美術館×柏市ゆかりの芸術家たち",
+      "url": "https://www.chiba-muse.or.jp/ART/exhibition/events/event-12397/",
+      "imageUrl": "https://www.chiba-muse.or.jp/ART/cms/wp-content/uploads/2026/10/4cfa2b1183bd715aa75ab3cc16119055.jpg",
+      "startDate": "2026-12-12",
+      "endDate": "2027-01-31"
     },
     {
       "facilityId": "chiba-pref-museum-art",
       "title": "大髙正人展―建築と都市のヒューマニズム―",
       "url": "https://www.chiba-muse.or.jp/ART/exhibition/events/event-11041/",
-      "imageUrl": "https://www.chiba-muse.or.jp/ART/cms/wp-content/uploads/2026/03/2ed15499ed7db503381c89ad0baa0031-1.jpg"
-    },
-    {
-      "facilityId": "chiba-pref-museum-art",
-      "title": "第50回千葉県移動美術館 旅するケンビコレクション&minus;千葉県立美術館&times;柏市ゆかりの芸術家たち",
-      "url": "https://www.chiba-muse.or.jp/ART/exhibition/events/event-12397/",
-      "imageUrl": "https://www.chiba-muse.or.jp/ART/cms/wp-content/uploads/2026/10/4cfa2b1183bd715aa75ab3cc16119055.jpg"
-    },
-    {
-      "facilityId": "chiba-city-museum-art",
-      "title": "月と星と―美術がつなぐとき",
-      "url": "https://www.ccma-net.jp/exhibitions/special/26-9-16-11-23/",
-      "imageUrl": "https://www.ccma-net.jp/wp-content/uploads/2026/07/A4_ol_RGB-630x887.jpg",
-      "startDate": "2026-09-16",
-      "endDate": "2026-11-23"
+      "imageUrl": "https://www.chiba-muse.or.jp/ART/cms/wp-content/uploads/2026/03/2ed15499ed7db503381c89ad0baa0031-1.jpg",
+      "startDate": "2027-01-30",
+      "endDate": "2027-04-11"
     },
     {
       "facilityId": "chiba-city-museum-art",
