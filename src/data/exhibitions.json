@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-07",
   "exhibitions": [
     {
       "facilityId": "nmwa",
@@ -127,14 +127,6 @@
     },
     {
       "facilityId": "mot",
-      "title": "多田美波―光、凛と ゆれる",
-      "url": "https://www.mot-art-museum.jp/exhibitions/Tada-Minami/",
-      "imageUrl": "https://www.mot-art-museum.jp/exhibitions/mototada_web_img_GIF.gif",
-      "startDate": "2026-08-29",
-      "endDate": "2026-12-06"
-    },
-    {
-      "facilityId": "mot",
       "title": "共時的星叢──時を共にした星たち 越境する芸術のまなざし",
       "url": "https://www.mot-art-museum.jp/exhibitions/Constellation/",
       "imageUrl": "https://www.mot-art-museum.jp/exhibitions/images/d158ed6cd8b78d6375813bd98237d90d5e764fc4.jpg",
@@ -175,10 +167,18 @@
     {
       "facilityId": "nezu-museum",
       "title": "企画展 彫る漆",
-      "url": "https://www.nezu-muse.or.jp/jp/exhibitions/upcoming/",
+      "url": "https://www.nezu-muse.or.jp/jp/exhibitions/current/",
       "imageUrl": "https://www.nezu-muse.or.jp/jp/exhibitions/images/main20261205.jpg?v5",
       "startDate": "2026-12-05",
       "endDate": "2027-01-17"
+    },
+    {
+      "facilityId": "nezu-museum",
+      "title": "企画展 みほとけ三昧 根津美術館の仏像コレクション",
+      "url": "https://www.nezu-muse.or.jp/jp/exhibitions/upcoming/",
+      "imageUrl": "https://www.nezu-muse.or.jp/jp/exhibitions/images/main20270130.jpg?v5",
+      "startDate": "2027-01-30",
+      "endDate": "2027-03-28"
     },
     {
       "facilityId": "2121-design-sight",
@@ -252,27 +252,11 @@
     },
     {
       "facilityId": "yamatane-museum",
-      "title": "ザ・ベスト・オブ・山種コレクションⅠ ―横山大観、竹内栖鳳から上村松園、速水御舟へ―（2026年）",
-      "url": "https://www.yamatane-museum.jp/exhibitions/2026/yamatane-collection1.html",
-      "imageUrl": "https://www.yamatane-museum.jp/uploads/9aa8dc1d512503fc8901d698bae3145a30ee0810.jpg",
-      "startDate": "2026-10-10",
-      "endDate": "2026-12-06"
-    },
-    {
-      "facilityId": "yamatane-museum",
       "title": "ザ・ベスト・オブ・山種コレクションⅡ ―東山魁夷、平山郁夫から千住博、山口晃へ―（2026年）",
       "url": "https://www.yamatane-museum.jp/exhibitions/2026/yamatane-collection2.html",
       "imageUrl": "https://www.yamatane-museum.jp/uploads/20261212-flyer-yamatane-collection2.jpg",
       "startDate": "2026-12-12",
       "endDate": "2027-03-07"
-    },
-    {
-      "facilityId": "ota-memorial",
-      "title": "葛飾応為「吉原格子先之図」 夜景の系譜",
-      "url": "https://www.ukiyoe-ota-muse.jp/katsushikaoi2026/",
-      "imageUrl": "https://www.ukiyoe-ota-muse.jp/wp-content/uploads/2026/08/katsushikaoi-flyer.jpg",
-      "startDate": "2026-10-06",
-      "endDate": "2026-12-06"
     },
     {
       "facilityId": "sompo-museum",
@@ -347,14 +331,6 @@
       "endDate": "2027-05-23"
     },
     {
-      "facilityId": "okada-museum",
-      "title": "金銀雲母きら ―かがやきの日本美術―",
-      "url": "https://www.okada-museum.com/exhibition/",
-      "imageUrl": "https://www.okada-museum.com/upload/d765b25104268beb591d1b5677d98458012235dc.jpg",
-      "startDate": "2026-06-14",
-      "endDate": "2026-12-06"
-    },
-    {
       "facilityId": "hakone-glass-forest",
       "title": "開館30周年記念 特別企画展「描かれたヴェネチアン・グラス～箱根ガラスの森美術館コレクション～」",
       "url": "https://www.hakone-garasunomori.jp/event/exhibition_2026/",
@@ -372,11 +348,9 @@
     },
     {
       "facilityId": "hakone-lalique",
-      "title": "ルネ・ラリックにみる日本とフランスの“かわいい”文化交流",
-      "url": "https://www.lalique-museum.com/plan/%e3%83%ab%e3%83%8d%e3%83%bb%e3%83%a9%e3%83%aa%e3%83%83%e3%82%af%e3%81%ab%e3%81%bf%e3%82%8b%e6%97%a5%e6%9c%ac%e3%81%a8%e3%83%95%e3%83%a9%e3%83%b3%e3%82%b9%e3%81%ae%e3%81%8b%e3%82%8f%e3%81%84/",
-      "imageUrl": "https://www.lalique-museum.com/wp/wp-content/uploads/1225_KAWAII_lafu-4.jpg",
-      "startDate": "2026-03-20",
-      "endDate": "2026-12-06"
+      "title": "過去の展示アーカイブ",
+      "url": "https://www.lalique-museum.com/plan/%e9%81%8e%e5%8e%bb%e3%81%ae%e5%b1%95%e7%a4%ba%e3%82%a2%e3%83%bc%e3%82%ab%e3%82%a4%e3%83%96/",
+      "imageUrl": "https://www.lalique-museum.com/wp/wp-content/uploads/672_505px-scaled.jpg"
     },
     {
       "facilityId": "yokosuka-museum",
@@ -443,13 +417,6 @@
       "endDate": "2027-04-05"
     },
     {
-      "facilityId": "kadokawa-musashino-museum",
-      "title": "角川源義の時代～荒波を越えて～",
-      "url": "https://kadcul.com/event/243",
-      "imageUrl": "https://kadcul.com/storage/files/shares/5F%20%E6%AD%A6%E8%94%B5%E9%87%8EG/%E8%A7%92%E5%B7%9D%E6%BA%90%E7%BE%A9%E5%B1%95/%E8%A7%92%E5%B7%9D%E6%BA%90%E7%BE%A9%E5%B1%95KV%EF%BC%88HP%E3%83%88%E3%83%83%E3%83%97%E7%94%A8%EF%BC%89_0323%E6%9B%B4%E6%96%B0_m.jpg?u=1774847534243",
-      "startDate": "2026-12-02"
-    },
-    {
       "facilityId": "chiba-pref-museum-art",
       "title": "大チーバくん展一さかざきちはるとチーバくんの20年",
       "url": "https://www.chiba-muse.or.jp/ART/exhibition/events/event-10036/",
@@ -496,14 +463,6 @@
       "imageUrl": "https://www.ccma-net.jp/wp-content/uploads/2022/04/%E5%B8%82%E5%B1%95.jpg",
       "startDate": "2027-02-20",
       "endDate": "2027-03-12"
-    },
-    {
-      "facilityId": "taro-okamoto-museum",
-      "title": "無料ミニ企画「ちょこっとTARO 太郎のかわいい」",
-      "url": "https://www.taromuseum.jp/nextexhibition.html",
-      "imageUrl": "https://www.taromuseum.jp/wp/wp-content/uploads/2026/02/%E3%81%A1%E3%82%87%E3%81%93%E3%81%A3%E3%81%A8TARO%E3%83%AD%E3%82%B4_page-0001-1-e1771554522862.png",
-      "startDate": "2026-07-18",
-      "endDate": "2026-12-06"
     }
   ]
 }
