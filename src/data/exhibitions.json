@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07",
+  "updatedAt": "2026-12-14",
   "exhibitions": [
     {
       "facilityId": "nmwa",
@@ -34,14 +34,6 @@
     },
     {
       "facilityId": "nact",
-      "title": "ルーヴル美術館展 ルネサンス",
-      "url": "https://www.nact.jp/exhibition_special/2026/louvre2026/",
-      "imageUrl": "https://www.nact.jp/exhibition_special/media/louvre2026_17.jpg",
-      "startDate": "2026-09-09",
-      "endDate": "2026-12-13"
-    },
-    {
-      "facilityId": "nact",
       "title": "少女漫画・インフィニティ 萩尾望都×山岸凉子×大和和紀 三人展",
       "url": "https://www.nact.jp/exhibition_special/2026/shojomanga/",
       "imageUrl": "https://www.nact.jp/exhibition_special/media/shojomanga2026_01.jpg",
@@ -60,7 +52,7 @@
       "facilityId": "mori-art",
       "title": "MAMプロジェクト035：ブリー・ルエイ",
       "url": "https://www.mori.art.museum/jp/exhibitions/mamproject035/index.html",
-      "imageUrl": "https://www.mori.art.museum/files/exhibitions/2026/08/05/img_mamproject035_01.jpg",
+      "imageUrl": "https://www.mori.art.museum/files/exhibitions/2026/12/08/img_mamproject035_04.jpg",
       "startDate": "2026-10-31",
       "endDate": "2027-03-28"
     },
@@ -124,14 +116,6 @@
       "title": "ちょっとMOTフェス 2026秋",
       "url": "https://www.mot-art-museum.jp/exhibitions/MOTPlus-ChottoMOTFes2026/",
       "imageUrl": "https://www.mot-art-museum.jp/_assets/images/head/og-image@2x.png"
-    },
-    {
-      "facilityId": "mot",
-      "title": "共時的星叢──時を共にした星たち 越境する芸術のまなざし",
-      "url": "https://www.mot-art-museum.jp/exhibitions/Constellation/",
-      "imageUrl": "https://www.mot-art-museum.jp/exhibitions/images/d158ed6cd8b78d6375813bd98237d90d5e764fc4.jpg",
-      "startDate": "2026-09-05",
-      "endDate": "2026-12-13"
     },
     {
       "facilityId": "artizon",
@@ -260,14 +244,6 @@
     },
     {
       "facilityId": "sompo-museum",
-      "title": "【開館50周年記念 アルベール・マルケ展】",
-      "url": "https://www.sompo-museum.org/exhibitions/2025/albertmarquet/",
-      "imageUrl": "https://www.sompo-museum.org/wp-content/uploads/2026/06/img_ex_index_marquet_mainvisual_pc.jpg",
-      "startDate": "2026-09-22",
-      "endDate": "2026-12-13"
-    },
-    {
-      "facilityId": "sompo-museum",
       "title": "【生誕130年東郷青児展】",
       "url": "https://www.sompo-museum.org/exhibitions/2025/togoseiji-130th-anniversary/",
       "imageUrl": "https://www.sompo-museum.org/wp-content/uploads/2025/10/togoseiji-130th-anniversary_thumbnail_pc_750.jpg",
@@ -329,6 +305,14 @@
       "imageUrl": "https://www.moma.pref.kanagawa.jp/wordpress/wp-content/uploads/2026-ito-shinsui-and-sekine-shoji-w_A-261x360.jpg",
       "startDate": "2027-02-13",
       "endDate": "2027-05-23"
+    },
+    {
+      "facilityId": "okada-museum",
+      "title": "特集展示「幕末・明治の画家たち」／常設展示",
+      "url": "https://www.okada-museum.com/exhibition/",
+      "imageUrl": "https://www.okada-museum.com/upload/a5c2439304c858e2c109fdeae10955a762fefd19.jpg",
+      "startDate": "2026-12-13",
+      "endDate": "2027-06-06"
     },
     {
       "facilityId": "hakone-glass-forest",
@@ -434,11 +418,11 @@
     },
     {
       "facilityId": "chiba-pref-museum-art",
-      "title": "大髙正人展―建築と都市のヒューマニズム―",
-      "url": "https://www.chiba-muse.or.jp/ART/exhibition/events/event-11041/",
-      "imageUrl": "https://www.chiba-muse.or.jp/ART/cms/wp-content/uploads/2026/03/2ed15499ed7db503381c89ad0baa0031-1.jpg",
-      "startDate": "2027-01-30",
-      "endDate": "2027-04-11"
+      "title": "2026年度デュッセルドルフ市へのアーティスト派遣事業に係る成果展 「Secondhand Balladen－古着のバラード」",
+      "url": "https://www.chiba-muse.or.jp/ART/exhibition/events/event-12551/",
+      "imageUrl": "https://www.chiba-muse.or.jp/ART/cms/wp-content/uploads/2026/11/1920_web-0889.jpg",
+      "startDate": "2027-02-02",
+      "endDate": "2027-02-14"
     },
     {
       "facilityId": "chiba-city-museum-art",
@@ -455,6 +439,14 @@
       "imageUrl": "https://www.ccma-net.jp/wp-content/uploads/2026/11/yagiA4_web-630x891.jpg",
       "startDate": "2026-12-09",
       "endDate": "2027-02-11"
+    },
+    {
+      "facilityId": "chiba-city-museum-art",
+      "title": "安西剛",
+      "url": "https://www.ccma-net.jp/exhibitions/lab/27-02-11-6-6/",
+      "imageUrl": "https://www.ccma-net.jp/wp-content/uploads/2026/12/lab23_A4-630x891.gif",
+      "startDate": "2027-02-11",
+      "endDate": "2027-06-06"
     },
     {
       "facilityId": "chiba-city-museum-art",
